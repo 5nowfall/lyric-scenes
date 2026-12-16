@@ -1,0 +1,14 @@
+{
+  "name": "lyric-scenes",
+  "productName": "Lyric Scenes",
+  "version": "0.1.0",
+  "description": "Spotify lyrics as big black-and-white typography",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  },
+  "dependencies": {}
+}

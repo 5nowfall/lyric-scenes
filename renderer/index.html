@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>lyric-scenes</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.spotify.com https://accounts.spotify.com https://lrclib.net; font-src 'self'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<div id="phrase"><div id="txt"></div></div>
+<div id="drag"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="smear" x="-20%" y="-10%" width="140%" height="120%">
+    <feGaussianBlur id="smearBlur" stdDeviation="0 0"/>
+  </filter>
+</svg>
+
+<div id="hud"><span id="hud-title"></span><span id="hud-artist"></span></div>
+<div id="toast"></div>
+
+<div id="setup">
+  <h1>LYRIC SCENES</h1>
+  <p class="sub">Your Spotify lyrics, one phrase at a time.</p>
+  <label>Spotify Client ID
+    <input id="clientId" placeholder="paste from developer.spotify.com/dashboard" spellcheck="false">
+  </label>
+  <p class="hint">In your Spotify app settings add this Redirect URI exactly:<br><code id="redirect"></code></p>
+  <div class="row">
+    <button id="connect">Connect Spotify</button>
+    <button id="demo" class="ghost">Demo (no Spotify)</button>
+  </div>
+  <p class="keys">F fullscreen · T keep on top · [ ] lyric timing −/+ 0.1s (Shift = 0.5s, saved per song) · C black/white mode · S this panel</p>
+  <p id="err"></p>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
